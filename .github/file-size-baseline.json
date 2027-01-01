@@ -3,6 +3,8 @@
 
     "ai/daemons/orchestrator/services/TenantRepoSyncService.mjs": 1404,
 
+    "ai/daemons/wake/receiver.mjs": 1007,
+
     "ai/scripts/lint/lint-config-template-ssot.mjs": 1381,
 
     "ai/scripts/maintenance/restore.mjs": 1004,
